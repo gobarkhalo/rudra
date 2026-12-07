@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mundra Medical & Provision Store | Trusted Pharmacy in Mundra Since 2005</title>
+  <meta name="description" content="Mundra Medical & Provision Store (મુદ્રા મેડીકલ & પ્રોવિઝન સ્ટોર) at Nadiwala Naka, Mundra, Gujarat. 100% genuine medicines, Ayurvedic wellness, personal care & daily provisions since 2005. Website made by Areex Cloud Team." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Gujarati -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            gujarati: ['"Noto Sans Gujarati"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              500: '#10b981',
+              600: '#059669',
+              700: '#0f766e',
+              800: '#115e59',
+              900: '#134e4a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Custom scrollbar & subtle animations */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0f766e;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .hero-pattern {
+      background-image: radial-gradient(#0f766e18 1.2px, transparent 1.2px);
+      background-size: 24px 24px;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+    @keyframes slideInRight {
+      from { transform: translateX(100%); }
+      to { transform: translateX(0); }
+    }
+    .drawer-enter {
+      animation: slideInRight 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased selection:bg-emerald-100 selection:text-teal-900 overflow-x-hidden">
+
+  <!-- ==================== 1. TOP ANNOUNCEMENT BAR ==================== -->
+  <div class="bg-teal-900 text-white text-xs sm:text-sm py-2.5 px-4 border-b border-teal-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 flex-wrap">
+        <span class="inline-flex items-center gap-1.5 font-medium text-emerald-200">
+          <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+          Serving Mundra &amp; Baroi Since 2005
+        </span>
+        <span class="hidden md:inline text-teal-500">•</span>
+        <span class="hidden md:inline text-teal-100">100% Genuine Medicines &amp; Daily Provisions</span>
+      </div>
+      <div class="flex items-center gap-3 ml-auto">
+        <!-- Dynamic Live Open/Closed Pill (Calculated in IST) -->
+        <span id="live-status-pill" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">
+          <span id="live-status-dot" class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="live-status-text">Checking Hours...</span>
+        </span>
+        <a href="tel:+919925036453" class="inline-flex items-center gap-1.5 font-semibold text-white hover:text-emerald-300 transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+          <span>+91 99250 36453</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. STICKY NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3 gap-4">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group shrink-0">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-teal-700 to-emerald-600 flex items-center justify-center shadow-md shadow-teal-700/20 group-hover:scale-105 transition-transform">
+            <!-- Custom Medical Cross + Leaf SVG -->
+            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3z" fill="rgba(255,255,255,0.18)" />
+              <path d="M12 8v8M8 12h8" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <div class="font-extrabold text-base sm:text-lg text-slate-900 tracking-tight group-hover:text-teal-700 transition">
+              Mundra Medical &amp; Provision Store
+            </div>
+            <div class="font-gujarati text-[11px] sm:text-xs font-semibold text-teal-700">
+              મુદ્રા મેડીકલ &amp; પ્રોવિઝન સ્ટોર
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
+          <a href="#home" class="hover:text-teal-700 transition">Home</a>
+          <a href="#categories" class="hover:text-teal-700 transition">Categories &amp; Products</a>
+          <a href="#services" class="hover:text-teal-700 transition">Why Choose Us</a>
+          <a href="#reviews" class="hover:text-teal-700 transition">Instagram &amp; Reviews</a>
+          <a href="#location" class="hover:text-teal-700 transition">Location &amp; Contact</a>
+        </nav>
+
+        <!-- Right Actions: Call Now + Get Directions + Mobile Menu -->
+        <div class="flex items-center gap-2.5">
+          <a href="tel:+919925036453" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-teal-800 border border-emerald-200 text-sm font-bold transition">
+            <i data-lucide="phone" class="w-4 h-4 text-teal-700"></i>
+            <span>Call Now</span>
+          </a>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Mundra+Medical+Luhar+St+Khajur+Bazar+Mundra+Gujarat+370421" target="_blank" rel="noopener" class="hidden md:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold shadow-sm shadow-teal-700/20 transition">
+            <i data-lucide="navigation" class="w-4 h-4"></i>
+            <span>Get Directions</span>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-5 shadow-lg">
+      <div class="flex flex-col space-y-1 text-sm font-semibold text-slate-700">
+        <a href="#home" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-emerald-50 hover:text-teal-700">Home</a>
+        <a href="#categories" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-emerald-50 hover:text-teal-700">Categories &amp; Products</a>
+        <a href="#services" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-emerald-50 hover:text-teal-700">Why Choose Us</a>
+        <a href="#reviews" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-emerald-50 hover:text-teal-700">Instagram &amp; Reviews</a>
+        <a href="#location" onclick="toggleMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-emerald-50 hover:text-teal-700">Location &amp; Contact</a>
+        <div class="pt-2 flex gap-2">
+          <a href="tel:+919925036453" onclick="toggleMobileMenu()" class="flex-1 text-center py-2.5 rounded-xl bg-teal-700 text-white font-semibold">Call Store</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Mundra+Medical+Luhar+St+Khajur+Bazar+Mundra+Gujarat+370421" target="_blank" rel="noopener" onclick="toggleMobileMenu()" class="flex-1 text-center py-2.5 rounded-xl bg-emerald-600 text-white font-semibold">Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 3. HERO SECTION ==================== -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-b from-emerald-50/70 via-white to-white hero-pattern pt-10 pb-16 sm:pt-14 sm:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Hero Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Trust Badge Pill -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-amber-200 shadow-sm text-xs sm:text-sm font-semibold text-slate-800">
+            <span class="flex items-center text-amber-500">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-500"></i>
+            </span>
+            <span>5.0★ Rated on Justdial &amp; Google</span>
+            <span class="text-slate-300">•</span>
+            <span class="text-teal-700">21+ Years in Mundra (Est. 2005)</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+            Your Trusted Neighborhood <span class="text-teal-700">Pharmacy &amp; Provision Store</span> in Mundra
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            Visit our walk-in store at <strong class="text-slate-800">Nadiwala Naka, Baroi, Mundra</strong> for 100% genuine allopathic medicines, Ayurvedic remedies, personal care, and daily provision essentials—personally assisted by proprietor <strong class="text-slate-800">Bhaveshbhai Thakkar</strong>.
+          </p>
+
+          <!-- Direct Walk-in & Inquiry CTAs -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a href="#location" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-sm sm:text-base shadow-md shadow-teal-700/20 transition">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+              <span>Visit Store / Get Directions</span>
+            </a>
+            <a href="tel:+919925036453" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-sm sm:text-base border border-slate-200 shadow-sm transition">
+              <i data-lucide="phone-call" class="w-5 h-5 text-teal-700"></i>
+              <span>Call +91 99250 36453</span>
+            </a>
+            <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20I%20want%20to%20check%20medicine%20availability%20before%20visiting%20the%20store." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-sm sm:text-base border border-emerald-200 transition">
+              <i data-lucide="message-circle" class="w-5 h-5 text-emerald-600"></i>
+              <span>Enquire on WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Quick Trust Highlights Row -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-5 border-t border-slate-200/80">
+            <div>
+              <div class="text-lg sm:text-xl font-extrabold text-teal-700">21+ Years</div>
+              <div class="text-xs text-slate-500 font-medium">Serving Since 2005</div>
+            </div>
+            <div>
+              <div class="text-lg sm:text-xl font-extrabold text-amber-500 flex items-center gap-1">
+                5.0 <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              </div>
+              <div class="text-xs text-slate-500 font-medium">Justdial &amp; Google</div>
+            </div>
+            <div>
+              <div class="text-lg sm:text-xl font-extrabold text-slate-900">100%</div>
+              <div class="text-xs text-slate-500 font-medium">Genuine Medicines</div>
+            </div>
+            <div>
+              <div class="text-lg sm:text-xl font-extrabold text-emerald-700">Walk-In</div>
+              <div class="text-xs text-slate-500 font-medium">Pharmacy &amp; Provisions</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right: Featured In-Store Specialties Card (Showcase Only, No Prices/Cart) -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-white rounded-3xl border border-slate-200/90 shadow-2xl shadow-teal-900/10 p-5 sm:p-6">
+            <!-- Header -->
+            <div class="flex items-center justify-between mb-5">
+              <div>
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">
+                  <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> In-Store Highlights
+                </span>
+                <h2 class="text-lg font-bold text-slate-900 mt-1">Featured on Our Shelves</h2>
+              </div>
+              <a href="https://www.instagram.com/mundra_medical_and_provision_1/" target="_blank" rel="noopener" class="p-2 rounded-xl bg-pink-50 text-pink-600 hover:bg-pink-100 transition" title="View on Instagram">
+                <i data-lucide="instagram" class="w-5 h-5"></i>
+              </a>
+            </div>
+
+            <!-- Two Real Instagram Product Highlights (No Price/Cart) -->
+            <div class="space-y-4">
+              <!-- Product 1: Rhumadac Pain Relief Oil -->
+              <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-gradient-to-r from-amber-50/90 to-orange-50/60 border border-amber-200/70">
+                <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-amber-700 via-orange-600 to-rose-700 text-white p-2 flex flex-col items-center justify-center text-center shadow-inner shrink-0">
+                  <span class="text-[9px] font-bold uppercase tracking-wider opacity-90">Ayurvedic</span>
+                  <span class="text-xs font-extrabold leading-tight mt-0.5">Rhumadac</span>
+                  <span class="text-[9px] opacity-90 mt-0.5">Pain Oil</span>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="font-bold text-slate-900 text-sm sm:text-base truncate">Rhumadac Pain Relief Oil</h3>
+                    <span class="text-[11px] font-bold text-emerald-700 bg-white px-2 py-0.5 rounded-full border border-emerald-200 shrink-0">In-Store</span>
+                  </div>
+                  <p class="text-xs text-slate-600 mt-1 line-clamp-2">Fast-acting Ayurvedic joint, knee &amp; muscle pain relief oil featured on our Instagram.</p>
+                  <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20is%20Rhumadac%20Pain%20Relief%20Oil%20available%20in%20store%3F" target="_blank" rel="noopener" class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-teal-700 hover:text-teal-900">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Ask Availability on WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <!-- Product 2: Mundra Neem & Aloe Vera Soap -->
+              <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-gradient-to-r from-emerald-50 to-teal-50/70 border border-emerald-200/80">
+                <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-emerald-600 via-teal-600 to-green-700 text-white p-2 flex flex-col items-center justify-center text-center shadow-inner shrink-0">
+                  <span class="text-[9px] font-bold uppercase tracking-wider opacity-90">Mundra</span>
+                  <span class="text-xs font-extrabold leading-tight mt-0.5">NEEM</span>
+                  <span class="text-[9px] opacity-90 mt-0.5">&amp; Aloe Soap</span>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="font-bold text-slate-900 text-sm sm:text-base truncate">Mundra Neem &amp; Aloe Vera Soap</h3>
+                    <span class="text-[11px] font-bold text-emerald-700 bg-white px-2 py-0.5 rounded-full border border-emerald-200 shrink-0">In-Store</span>
+                  </div>
+                  <p class="text-xs text-slate-600 mt-1 line-clamp-2">Pure Neem Extract &amp; Aloe Vera herbal bathing bar for clean, nourished skin.</p>
+                  <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20is%20Mundra%20Neem%20%26%20Aloe%20Vera%20Soap%20available%20in%20store%3F" target="_blank" rel="noopener" class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-teal-700 hover:text-teal-900">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Ask Availability on WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Storefront Mini Badge -->
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-600">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                <span>Nadiwala Naka, Mundra • Mon–Sat 10 AM – 8 PM</span>
+              </div>
+              <a href="#location" class="font-bold text-teal-700 hover:underline">Get Map →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. WHAT WE OFFER / IN-STORE CATEGORIES & PRODUCTS ==================== -->
+  <section id="categories" class="py-16 sm:py-24 bg-white border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-teal-800 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="store" class="w-3.5 h-3.5"></i> Walk-In Store Showcase
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-3">
+          What We Offer In-Store
+        </h2>
+        <p class="text-slate-600 mt-2.5 text-sm sm:text-base">
+          Explore our comprehensive range of pharmacy medicines, Ayurvedic specialties, and daily provision essentials available at our Nadiwala Naka counter.
+        </p>
+      </div>
+
+      <!-- 5 Core Category Cards -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-14">
+        <!-- Category 1 -->
+        <div class="bg-emerald-50/40 rounded-3xl p-6 border border-emerald-100 hover:border-teal-300 hover:shadow-lg transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-teal-700 text-white flex items-center justify-center mb-4 shadow-sm">
+              <i data-lucide="pill" class="w-6 h-6"></i>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-extrabold text-lg text-slate-900">Prescription &amp; OTC Medicines</h3>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-teal-800 shrink-0">Available In-Store</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Genuine allopathic medicines, chronic care refills (diabetes, BP, cardiac), fever &amp; cold remedies, ORS hydration, and sterile first-aid supplies.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-emerald-200/60">
+            <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20I%20would%20like%20to%20check%20medicine%20availability%20in-store." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-teal-700 hover:text-teal-900">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> Ask Availability on WhatsApp →
+            </a>
+          </div>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="bg-amber-50/40 rounded-3xl p-6 border border-amber-100 hover:border-amber-300 hover:shadow-lg transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-amber-600 text-white flex items-center justify-center mb-4 shadow-sm">
+              <i data-lucide="leaf" class="w-6 h-6"></i>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-extrabold text-lg text-slate-900">Ayurvedic &amp; Herbal Care</h3>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 shrink-0">Store Specialty</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Featuring <strong>Rhumadac Pain Relief Oil</strong>, <strong>Mundra Neem &amp; Aloe Vera Soap</strong>, Chyawanprash immunity boosters, and herbal cough syrups.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-amber-200/60">
+            <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20I%20want%20to%20enquire%20about%20Ayurvedic%20%26%20Herbal%20products%20in%20store." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-800 hover:text-amber-950">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> Ask Availability on WhatsApp →
+            </a>
+          </div>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="bg-sky-50/40 rounded-3xl p-6 border border-sky-100 hover:border-sky-300 hover:shadow-lg transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sky-600 text-white flex items-center justify-center mb-4 shadow-sm">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-extrabold text-lg text-slate-900">Personal Care &amp; Skin Care</h3>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-800 shrink-0">Available In-Store</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Herbal face washes, neem &amp; aloe soaps, moisturizing creams, lip balms, lubricating eye drops, sunscreens, and gentle daily deodorants.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-sky-200/60">
+            <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20I%20want%20to%20check%20Personal%20%26%20Skin%20Care%20items%20in%20store." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-sky-800 hover:text-sky-950">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> Ask Availability on WhatsApp →
+            </a>
+          </div>
+        </div>
+
+        <!-- Category 4 -->
+        <div class="bg-rose-50/40 rounded-3xl p-6 border border-rose-100 hover:border-rose-300 hover:shadow-lg transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-rose-600 text-white flex items-center justify-center mb-4 shadow-sm">
+              <i data-lucide="baby" class="w-6 h-6"></i>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-extrabold text-lg text-slate-900">Baby Care &amp; Nutrition</h3>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 shrink-0">Available In-Store</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Infant nutrition &amp; health drinks, protein &amp; vitamin supplements, gentle baby lotions, wipes, diapers, and hygiene essentials for mothers &amp; babies.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-rose-200/60">
+            <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20I%20want%20to%20enquire%20about%20Baby%20Care%20%26%20Nutrition%20items." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-rose-800 hover:text-rose-950">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> Ask Availability on WhatsApp →
+            </a>
+          </div>
+        </div>
+
+        <!-- Category 5 -->
+        <div class="bg-teal-50/40 rounded-3xl p-6 border border-teal-100 hover:border-teal-300 hover:shadow-lg transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-emerald-700 text-white flex items-center justify-center mb-4 shadow-sm">
+              <i data-lucide="shopping-basket" class="w-6 h-6"></i>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-extrabold text-lg text-slate-900">Daily Provision &amp; General Store</h3>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 shrink-0">Available In-Store</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Everyday household essentials, Glucose-D energy drinks, liquid handwashes, sanitizers, oral care, and general provision items under one roof.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-teal-200/60">
+            <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20I%20want%20to%20enquire%20about%20Daily%20Provision%20items%20in%20store." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-teal-800 hover:text-teal-950">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> Ask Availability on WhatsApp →
+            </a>
+          </div>
+        </div>
+
+        <!-- Category 6: Health Monitoring Devices -->
+        <div class="bg-slate-50 rounded-3xl p-6 border border-slate-200 hover:border-teal-300 hover:shadow-lg transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-slate-800 text-white flex items-center justify-center mb-4 shadow-sm">
+              <i data-lucide="activity" class="w-6 h-6"></i>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="font-extrabold text-lg text-slate-900">Home Health Devices</h3>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-800 shrink-0">Available In-Store</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Digital clinical thermometers, automatic blood pressure monitors, glucometers &amp; test strips, pulse oximeters, and orthopedic supports.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200">
+            <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20I%20want%20to%20check%20Health%20Devices%20availability%20in%20store." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-800 hover:text-teal-700">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> Ask Availability on WhatsApp →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Shelf Items Grid (Showcase Only - No Prices, No Cart) -->
+      <div class="mb-10">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <div>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Popular In-Store Products</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Frequently requested pharmacy, herbal &amp; provision items at our Nadiwala Naka store.</p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-800 bg-emerald-50 px-3 py-1.5 rounded-full border border-emerald-200 w-fit">
+            <i data-lucide="info" class="w-3.5 h-3.5"></i> Walk-in purchase only • Enquire on WhatsApp before visiting
+          </span>
+        </div>
+
+        <div id="showcase-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Populated cleanly via JS without prices or buy buttons -->
+        </div>
+      </div>
+
+      <!-- "Checking for a Specific Medicine?" Inquiry Banner -->
+      <div class="mt-10 rounded-3xl bg-gradient-to-r from-teal-800 via-teal-700 to-emerald-700 p-6 sm:p-8 text-white shadow-xl shadow-teal-900/10">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="space-y-1.5">
+            <h3 class="text-xl sm:text-2xl font-extrabold">Looking for a specific medicine before visiting?</h3>
+            <p class="text-emerald-100 text-sm sm:text-base">Type the medicine or brand name below to check in-store stock directly with Bhaveshbhai on WhatsApp.</p>
+          </div>
+          <form onsubmit="askMedicineOnWhatsApp(event)" class="flex flex-col sm:flex-row gap-2.5 w-full lg:w-auto">
+            <input id="custom-med-input" type="text" required placeholder="e.g., Rhumadac Oil, Telma 40, Dolo 650..." class="px-4 py-3 rounded-xl text-slate-900 placeholder-slate-400 text-sm sm:w-72 focus:outline-none focus:ring-2 focus:ring-emerald-300" />
+            <button type="submit" class="px-6 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-900 font-extrabold text-sm flex items-center justify-center gap-2 transition shrink-0">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Check Stock on WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. WHY CHOOSE US & SERVICES ==================== -->
+  <section id="services" class="py-16 sm:py-24 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="heart-handshake" class="w-3.5 h-3.5"></i> Why Mundra Trusts Us
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-3">
+          Complete Healthcare &amp; Provision Under One Roof
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/80 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-teal-700 flex items-center justify-center mb-4">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">100% Genuine Sourced Medicines</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">All allopathic, Ayurvedic, and surgical products are sourced directly from authorized distributors with proper batch &amp; expiry checks.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/80 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+            <i data-lucide="award" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">21+ Years Local Trust (Est. 2005)</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Serving generations of families in Mundra, Baroi, and surrounding Kutch villages with honest pricing and reliable availability.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/80 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center mb-4">
+            <i data-lucide="shopping-basket" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">Medical + Provision Convenience</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Get your family's prescriptions, herbal soaps, baby care, hygiene supplies, and daily provision essentials in one single stop.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/80 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center mb-4">
+            <i data-lucide="user-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">Personal Pharmacist Guidance</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Direct, friendly guidance by proprietor <strong>Bhaveshbhai Thakkar</strong> for dosage clarity, OTC care, and wellness recommendations.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/80 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+            <i data-lucide="phone-call" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">Quick Stock Inquiry Before Visit</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Call or message us on WhatsApp at <strong>+91 99250 36453</strong> to confirm medicine availability before visiting Nadiwala Naka.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl border border-slate-200/80 hover:shadow-lg transition">
+          <div class="w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center mb-4">
+            <i data-lucide="eye" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900">Eye, Skin &amp; Herbal Care</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Curated range of lubricating eye drops, Mundra Neem &amp; Aloe Vera soaps, Ayurvedic pain oils, and gentle skincare products.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. CUSTOMER REVIEWS & INSTAGRAM SHOWCASE ==================== -->
+  <section id="reviews" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Left: Verified Customer Reviews -->
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider">
+              <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-500"></i> 5.0 / 5.0 Rated Pharmacy
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">
+              Loved by Customers in Mundra
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-1.5">Verified feedback from our local community on Justdial &amp; Google.</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <!-- Review 1: Justdial (Adarsh Pandey) -->
+            <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <div class="flex text-amber-400">
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                  </div>
+                  <span class="text-xs font-bold text-orange-700 bg-white px-2.5 py-0.5 rounded-full border border-orange-200">Justdial</span>
+                </div>
+                <p class="text-slate-800 font-medium text-sm leading-relaxed">
+                  "Quality products: Mundra Medical is a top-notch pharmacy that truly excels in providing quality products. Their extensive range of medications and health supplies makes it super reliable."
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-slate-200 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-amber-500 text-white font-bold text-xs flex items-center justify-center">AP</div>
+                <div>
+                  <div class="text-xs font-bold text-slate-900">Adarsh Pandey</div>
+                  <div class="text-[11px] text-slate-500">Justdial Verified • 5.0 ★</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2: Justdial (Kalu) & Google -->
+            <div class="bg-emerald-50/50 p-6 rounded-3xl border border-emerald-100 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <div class="flex text-amber-400">
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                  </div>
+                  <span class="text-xs font-bold text-teal-700 bg-white px-2.5 py-0.5 rounded-full border border-emerald-200">Verified Local</span>
+                </div>
+                <p class="text-slate-800 font-medium text-sm sm:text-base leading-relaxed">
+                  "Best shop and all the medicines are available. Very helpful and polite service by Bhaveshbhai at Nadiwala Naka."
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-emerald-200/60 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-teal-700 text-white font-bold text-xs flex items-center justify-center">KL</div>
+                <div>
+                  <div class="text-xs font-bold text-slate-900">Kalu &amp; Local Customers</div>
+                  <div class="text-[11px] text-slate-500">Mundra, Gujarat • 5.0 ★</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <a href="https://www.justdial.com/Mundra/Mundra-Medical-Baroi/9999P28388-28388-130816130449-R8E2_BZDET" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold transition">
+              <i data-lucide="external-link" class="w-4 h-4"></i> View on Justdial
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Mundra+Medical+Luhar+St+Khajur+Bazar+Mundra+Gujarat+370421" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 text-xs sm:text-sm font-semibold transition">
+              <i data-lucide="star" class="w-4 h-4 text-amber-500"></i> Rate on Google Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Instagram Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-teal-950 rounded-3xl p-6 text-white shadow-xl">
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-amber-400 via-pink-500 to-purple-600 p-0.5 shrink-0">
+                  <div class="w-full h-full rounded-full bg-slate-900 flex items-center justify-center font-extrabold text-sm text-emerald-300">MM</div>
+                </div>
+                <div>
+                  <div class="font-bold text-sm">@mundra_medical_and_provision_1</div>
+                  <div class="text-xs text-slate-300">Bhaveshbhai Thakkar • Nadiwala Naka, Mundra 370421</div>
+                </div>
+              </div>
+              <a href="https://www.instagram.com/mundra_medical_and_provision_1/" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-pink-500 to-rose-500 hover:opacity-90 text-xs font-bold transition shrink-0">
+                Follow
+              </a>
+            </div>
+
+            <!-- 3 Stylized Instagram Post Tiles -->
+            <div class="grid grid-cols-3 gap-2.5 mb-5">
+              <div class="aspect-square rounded-2xl bg-gradient-to-br from-amber-700 to-rose-800 p-2.5 flex flex-col justify-between border border-white/10">
+                <span class="text-[9px] uppercase font-bold text-amber-200">Featured</span>
+                <div class="text-xs font-extrabold leading-tight">Rhumadac Pain Relief Oil</div>
+              </div>
+              <div class="aspect-square rounded-2xl bg-gradient-to-br from-emerald-600 to-teal-800 p-2.5 flex flex-col justify-between border border-white/10">
+                <span class="text-[9px] uppercase font-bold text-emerald-200">Featured</span>
+                <div class="text-xs font-extrabold leading-tight">Mundra NEEM &amp; Aloe Soap</div>
+              </div>
+              <div class="aspect-square rounded-2xl bg-gradient-to-br from-sky-700 to-slate-800 p-2.5 flex flex-col justify-between border border-white/10">
+                <span class="text-[9px] uppercase font-bold text-sky-200">Storefront</span>
+                <div class="text-xs font-extrabold leading-tight font-gujarati">મુદ્રા મેડીકલ &amp; પ્રોવિઝન સ્ટોર</div>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Follow our official Instagram <strong class="text-white">@mundra_medical_and_provision_1</strong> for updates from Nadiwala Naka, Mundra (370421). Contact: <strong class="text-emerald-300">9925036453</strong>.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. GOOGLE MAP LOCATION, STORE TIMINGS & CONTACT ==================== -->
+  <section id="location" class="py-16 sm:py-24 bg-emerald-50/50 border-t border-emerald-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Visit Our Walk-In Store
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-3">
+          Find Us at Nadiwala Naka, Baroi, Mundra
+        </h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Conveniently located at Nadiwala Naka, Baroi, Mundra - 370421, Kutch, Gujarat.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Embedded Interactive Google Map -->
+        <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-white min-h-[360px]">
+          <iframe
+            title="Mundra Medical & Provision Store Google Maps Location"
+            src="https://maps.google.com/maps?q=Mundra+Medical,+Luhar+St,+Khajur+Bazar,+Bramhapuri,+Mundra,+Gujarat+370421&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full min-h-[360px] lg:min-h-[460px]"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <!-- Contact Details & Store Hours Card -->
+        <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-lg flex flex-col justify-between space-y-6">
+          <div class="space-y-5">
+            <div>
+              <h3 class="text-xl font-extrabold text-slate-900">Mundra Medical &amp; Provision Store</h3>
+              <p class="font-gujarati text-sm font-semibold text-teal-700 mt-0.5">મુદ્રા મેડીકલ &amp; પ્રોવિઝન સ્ટોર</p>
+            </div>
+
+            <div class="space-y-4 text-sm">
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-emerald-50 text-teal-700 flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-slate-900">Full Store Address</div>
+                  <div class="text-slate-600 mt-0.5">Nadiwala Naka, Luhar Street, Khajur Bazar, Bramhapuri, Baroi, Mundra - 370421, Kutch, Gujarat</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-emerald-50 text-teal-700 flex items-center justify-center shrink-0">
+                  <i data-lucide="user" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-slate-900">Proprietor</div>
+                  <div class="text-slate-600 mt-0.5">Bhaveshbhai Thakkar</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-emerald-50 text-teal-700 flex items-center justify-center shrink-0">
+                  <i data-lucide="phone-call" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="font-bold text-slate-900">Phone &amp; WhatsApp Inquiry</div>
+                  <a href="tel:+919925036453" class="text-teal-700 font-bold hover:underline mt-0.5 inline-block">+91 99250 36453</a>
+                </div>
+              </div>
+
+              <!-- Store Hours Table -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-xl bg-emerald-50 text-teal-700 flex items-center justify-center shrink-0">
+                  <i data-lucide="clock" class="w-4 h-4"></i>
+                </div>
+                <div class="flex-1">
+                  <div class="font-bold text-slate-900 mb-1.5">Store Timings</div>
+                  <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/80 space-y-1.5 text-xs">
+                    <div class="flex items-center justify-between">
+                      <span class="font-semibold text-slate-700">Monday – Saturday</span>
+                      <span class="font-bold text-teal-800">10:00 AM – 8:00 PM</span>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-slate-200/70 pt-1.5">
+                      <span class="font-semibold text-slate-700">Sunday</span>
+                      <span class="font-bold text-rose-600">Closed</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Action Buttons -->
+          <div class="grid grid-cols-2 gap-3 pt-2">
+            <a href="https://www.google.com/maps/search/?api=1&query=Mundra+Medical+Luhar+St+Khajur+Bazar+Mundra+Gujarat+370421" target="_blank" rel="noopener" class="col-span-2 py-3 px-4 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+              <i data-lucide="navigation" class="w-4 h-4"></i> Open in Google Maps
+            </a>
+            <a href="tel:+919925036453" class="py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition">
+              <i data-lucide="phone" class="w-4 h-4 text-teal-700"></i> Call Now
+            </a>
+            <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20I%20would%20like%20to%20enquire%20about%20medicine%20availability." target="_blank" rel="noopener" class="py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. FAQ ACCORDION ==================== -->
+  <section class="py-16 sm:py-20 bg-white border-t border-slate-200/80">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Frequently Asked Questions</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2">Helpful information before visiting Mundra Medical &amp; Provision Store.</p>
+      </div>
+
+      <div class="space-y-3" id="faq-list">
+        <!-- FAQ 1 -->
+        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+          <button onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-sm sm:text-base hover:bg-slate-50 transition">
+            <span>Do you accept online orders or online payments on the website?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0"></i>
+          </button>
+          <div class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">
+            No, we operate strictly as a walk-in neighborhood pharmacy &amp; provision store at Nadiwala Naka, Baroi, Mundra. You can call or WhatsApp us at +91 99250 36453 to check medicine availability before visiting the counter.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+          <button onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-sm sm:text-base hover:bg-slate-50 transition">
+            <span>Do I need a doctor's prescription for prescription medicines?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0"></i>
+          </button>
+          <div class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">
+            Yes, please bring a valid doctor's prescription when visiting our pharmacy counter for Schedule H/H1 prescription medicines. Over-the-counter (OTC) health products, Ayurvedic items, and daily provisions do not require a prescription.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+          <button onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-sm sm:text-base hover:bg-slate-50 transition">
+            <span>What are your store opening hours?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0"></i>
+          </button>
+          <div class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">
+            Our store is open Monday through Saturday from 10:00 AM to 8:00 PM, and remains closed on Sundays. For urgent inquiries, you may contact Bhaveshbhai Thakkar at +91 99250 36453.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="border border-slate-200 rounded-2xl overflow-hidden">
+          <button onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-slate-900 text-sm sm:text-base hover:bg-slate-50 transition">
+            <span>Where is Mundra Medical &amp; Provision Store located?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0"></i>
+          </button>
+          <div class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed">
+            We are located at Nadiwala Naka, Luhar Street, Khajur Bazar, Bramhapuri, Baroi, Mundra - 370421, Kutch, Gujarat. You can tap "Open in Google Maps" in the Location section above for turn-by-turn directions.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. FOOTER ==================== -->
+  <footer class="bg-slate-900 text-slate-300 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-slate-800">
+        <!-- Store Info -->
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center font-extrabold">M</div>
+            <div>
+              <div class="font-extrabold text-white text-lg">Mundra Medical &amp; Provision Store</div>
+              <div class="font-gujarati text-xs text-emerald-400">મુદ્રા મેડીકલ &amp; પ્રોવિઝન સ્ટોર</div>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+            Trusted walk-in pharmacy &amp; provision store in Mundra, Kutch, Gujarat since 2005. Committed to 100% genuine medicines, Ayurvedic wellness, and caring service.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="md:col-span-3 space-y-2.5 text-sm">
+          <div class="font-bold text-white mb-3">Quick Links</div>
+          <div><a href="#home" class="hover:text-emerald-400 transition">Home</a></div>
+          <div><a href="#categories" class="hover:text-emerald-400 transition">Categories &amp; Products</a></div>
+          <div><a href="#services" class="hover:text-emerald-400 transition">Why Choose Us</a></div>
+          <div><a href="#reviews" class="hover:text-emerald-400 transition">Instagram &amp; Reviews</a></div>
+          <div><a href="#location" class="hover:text-emerald-400 transition">Google Map &amp; Contact</a></div>
+        </div>
+
+        <!-- Contact -->
+        <div class="md:col-span-4 space-y-2.5 text-sm">
+          <div class="font-bold text-white mb-3">Visit &amp; Contact</div>
+          <p class="text-slate-400">Nadiwala Naka, Luhar St, Khajur Bazar, Bramhapuri, Baroi, Mundra - 370421, Kutch, Gujarat</p>
+          <p><a href="tel:+919925036453" class="text-emerald-400 font-semibold hover:underline">+91 99250 36453</a> (Bhaveshbhai Thakkar)</p>
+          <p class="text-slate-400">Mon – Sat: 10:00 AM – 8:00 PM | Sun: Closed</p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://www.instagram.com/mundra_medical_and_provision_1/" target="_blank" rel="noopener" class="p-2 rounded-lg bg-slate-800 hover:bg-pink-600 text-white transition" title="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="https://wa.me/919925036453" target="_blank" rel="noopener" class="p-2 rounded-lg bg-slate-800 hover:bg-emerald-600 text-white transition" title="WhatsApp">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.justdial.com/Mundra/Mundra-Medical-Baroi/9999P28388-28388-130816130449-R8E2_BZDET" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-orange-600 text-white text-xs font-bold transition">
+              Justdial
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Healthcare Disclaimer -->
+      <div class="py-5 border-b border-slate-800 text-xs text-slate-500 text-center">
+        <strong>Healthcare Notice:</strong> Mundra Medical &amp; Provision Store is an offline walk-in pharmacy &amp; provision store. Prescription medicines are dispensed strictly at the store counter against a valid doctor's prescription.
+      </div>
+
+      <!-- Bottom Copyright & Prominent Areex Cloud Team Badge -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div>© 2026 Mundra Medical &amp; Provision Store. All rights reserved.</div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/90 border border-teal-500/40 text-slate-200 shadow-sm">
+          <i data-lucide="code-2" class="w-4 h-4 text-emerald-400"></i>
+          <span>Website Made by <strong class="text-white font-extrabold tracking-wide">Areex Cloud Team</strong></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP INQUIRY BUTTON ==================== -->
+  <a href="https://wa.me/919925036453?text=Hello%20Mundra%20Medical%2C%20I%20would%20like%20to%20enquire%20about%20medicine%20availability." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl shadow-emerald-600/30 flex items-center justify-center hover:scale-105 transition">
+    <i data-lucide="message-circle" class="w-7 h-7"></i>
+  </a>
+
+  <!-- ==================== JAVASCRIPT LOGIC (SHOWCASE ONLY, NO E-COMMERCE) ==================== -->
+  <script>
+    // ---------- 1. FEATURED IN-STORE ITEMS (SHOWCASE ONLY — NO PRICES OR CART) ----------
+    const SHOWCASE_ITEMS = [
+      {
+        name: 'Rhumadac Pain Relief Oil',
+        category: 'Ayurvedic & Herbal Care',
+        badge: 'Instagram Special',
+        badgeColor: 'bg-amber-100 text-amber-800',
+        gradient: 'from-amber-700 via-orange-600 to-rose-700',
+        icon: 'flame',
+        desc: 'Ayurvedic joint, knee & muscle pain relief oil featured on our official Instagram.'
+      },
+      {
+        name: 'Mundra Neem & Aloe Vera Soap',
+        category: 'Personal Care & Skin Care',
+        badge: 'Store Signature',
+        badgeColor: 'bg-emerald-100 text-emerald-800',
+        gradient: 'from-emerald-600 via-teal-600 to-green-700',
+        icon: 'leaf',
+        desc: 'Pure Neem Extract & Aloe Vera herbal bathing bar for clean, healthy skin.'
+      },
+      {
+        name: 'Allopathic & Chronic Care',
+        category: 'Prescription & OTC',
+        badge: 'Available In-Store',
+        badgeColor: 'bg-sky-100 text-sky-800',
+        gradient: 'from-teal-700 to-cyan-800',
+        icon: 'pill',
+        desc: '100% genuine batch-verified medicines for diabetes, BP, cardiac & general care.'
+      },
+      {
+        name: 'ORS, Fever & First-Aid Essentials',
+        category: 'OTC & First Aid',
+        badge: 'Available In-Store',
+        badgeColor: 'bg-sky-100 text-sky-800',
+        gradient: 'from-orange-500 to-amber-600',
+        icon: 'cross',
+        desc: 'WHO-formula ORS hydration salts, antiseptic liquids, bandages & OTC relief.'
+      },
+      {
+        name: 'Digital BP & Glucometer Kits',
+        category: 'Home Health Devices',
+        badge: 'Available In-Store',
+        badgeColor: 'bg-sky-100 text-sky-800',
+        gradient: 'from-slate-700 to-teal-800',
+        icon: 'activity',
+        desc: 'Clinical thermometers, blood pressure monitors, glucometers & test strips.'
+      },
+      {
+        name: 'Chyawanprash & Herbal Syrups',
+        category: 'Ayurvedic & Herbal Care',
+        badge: 'Herbal Range',
+        badgeColor: 'bg-emerald-100 text-emerald-800',
+        gradient: 'from-amber-800 to-yellow-700',
+        icon: 'sparkles',
+        desc: 'Traditional Ayurvedic immunity boosters and Tulsi-Honey cough formulations.'
+      },
+      {
+        name: 'Baby Care & Infant Nutrition',
+        category: 'Baby Care & Nutrition',
+        badge: 'Available In-Store',
+        badgeColor: 'bg-rose-100 text-rose-800',
+        gradient: 'from-pink-500 to-rose-500',
+        icon: 'baby',
+        desc: 'Gentle baby lotions, soft diapers, wipes, and trusted infant nutrition products.'
+      },
+      {
+        name: 'Glucose-D & Daily Provisions',
+        category: 'Daily Provision & General',
+        badge: 'Provision Store',
+        badgeColor: 'bg-teal-100 text-teal-800',
+        gradient: 'from-sky-500 to-emerald-600',
+        icon: 'shopping-basket',
+        desc: 'Instant energy powders, handwash hygiene combos & everyday general items.'
+      }
+    ];
+
+    // ---------- 2. LIVE IST STORE HOURS STATUS (MON–SAT 10 AM – 8 PM, SUN CLOSED) ----------
+    function updateLiveStatus() {
+      const now = new Date();
+      const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+      const ist = new Date(utc + (3600000 * 5.5));
+      const day = ist.getDay(); // 0 = Sunday
+      const hour = ist.getHours();
+
+      const pill = document.getElementById('live-status-pill');
+      const dot = document.getElementById('live-status-dot');
+      const text = document.getElementById('live-status-text');
+
+      if (day !== 0 && hour >= 10 && hour < 20) {
+        text.textContent = 'Open Now • Till 8:00 PM';
+        pill.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-200 border border-emerald-400/30';
+        dot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+      } else if (day === 0) {
+        text.textContent = 'Closed Today (Sunday)';
+        pill.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-200 border border-amber-400/30';
+        dot.className = 'w-2 h-2 rounded-full bg-amber-400';
+      } else {
+        text.textContent = 'Closed • Opens 10:00 AM';
+        pill.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-200 border border-amber-400/30';
+        dot.className = 'w-2 h-2 rounded-full bg-amber-400';
+      }
+    }
+
+    // ---------- 3. RENDER IN-STORE SHOWCASE ITEMS ----------
+    function renderShowcaseItems() {
+      const grid = document.getElementById('showcase-grid');
+      if (!grid) return;
+
+      grid.innerHTML = SHOWCASE_ITEMS.map(item => {
+        const waText = encodeURIComponent(`Hello Mundra Medical, is "${item.name}" currently available in store?`);
+        return `
+          <div class="group bg-white rounded-3xl border border-slate-200/90 hover:border-teal-300 hover:shadow-xl hover:shadow-teal-900/5 transition flex flex-col overflow-hidden">
+            <div class="relative h-36 bg-gradient-to-br ${item.gradient} p-5 flex flex-col justify-between text-white">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${item.badgeColor} shadow-xs">${item.badge}</span>
+                <div class="w-9 h-9 rounded-xl bg-white/15 backdrop-blur-xs flex items-center justify-center">
+                  <i data-lucide="${item.icon}" class="w-5 h-5 text-white"></i>
+                </div>
+              </div>
+              <div>
+                <div class="text-[11px] font-semibold uppercase tracking-wider text-white/80">${item.category}</div>
+                <div class="font-extrabold text-base leading-snug mt-0.5 line-clamp-1">${item.name}</div>
+              </div>
+            </div>
+
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <h4 class="font-bold text-slate-900 text-base leading-snug">${item.name}</h4>
+                <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">${item.desc}</p>
+              </div>
+
+              <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+                <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Walk-In Store</span>
+                <a href="https://wa.me/919925036453?text=${waText}" target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-xs font-bold text-teal-700 hover:text-teal-900">
+                  <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Ask Stock
+                </a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ---------- 4. WHATSAPP STOCK AVAILABILITY INQUIRY ----------
+    function askMedicineOnWhatsApp(e) {
+      e.preventDefault();
+      const med = document.getElementById('custom-med-input').value.trim();
+      if (!med) return;
+      const msg = `Hello Mundra Medical, is "${med}" currently available at your store?`;
+      window.open(`https://wa.me/919925036453?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    }
+
+    // ---------- 5. UI HELPERS (FAQ & MOBILE MENU) ----------
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function toggleFaq(btn) {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('i');
+      content.classList.toggle('hidden');
+      icon.classList.toggle('rotate-180');
+    }
+
+    // ---------- 6. INITIALIZATION ----------
+    window.addEventListener('DOMContentLoaded', () => {
+      updateLiveStatus();
+      renderShowcaseItems();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
